@@ -1,0 +1,217 @@
+{
+  "type": "page",
+  "title": "Tasks Kanban",
+  "body": [
+    {
+      "type": "form",
+      "id": "tasks-kanban",
+      "title": "Tasks Kanban",
+      "debug": true,
+      "initApi": {
+        "method": "get",
+        "url": "/api/collections/tasks/records?expand=user&sort=-duedate",
+        "headers": {
+          "Authorization": "${ls:pb_auth.token}"
+        }
+      },
+      "controls": [
+        {
+          "type": "kanban-board",
+           "name": "items",
+           "taskSchema": {
+            "type": "card",
+            "className": "bg-blue-white rounded-md cursor-pointer",
+            "body": [
+              { "type": "tpl", "tpl": "ID: ${id}", "className": "font-bold" },
+              { "type": "tpl", "tpl": "${type}" },
+              { "type": "tpl", "tpl": "${expand.user.name}", "className": "text-blue-500" },
+              { "type": "tpl", "tpl": "${duedate}" }
+            ]
+          },
+          "statusField": "status",
+          "statusOptions": [
+            {
+              "label": "Todo",
+              "value": "todo",
+              "icon": "fa fa-check-square-o"
+            },
+            {
+              "label": "In Progress",
+              "value": "doing",
+              "icon": "fa fa-spinner"
+            },
+            {
+              "label": "Done",
+              "value": "done",
+              "icon": "fa fa-check-circle"
+            }
+          ],
+          "onEvent": {
+            "moved": {
+              "actions": [
+                {
+                  "actionType": "custom",
+                  "script": "console.log('Moved' + event.data.data); //event.stopPropagation();"
+                },
+                {
+                  "actionType": "ajax",
+                  "args": {
+                    "api": {
+                      "method": "patch",
+                      "url": "/api/collections/tasks/records/${event.data.data.id}",
+                      "headers": {
+                        "Authorization": "${ls:pb_auth.token}"
+                      },
+                      "data": {
+                        "status": "${event.data.data.status}"
+                      },
+                      "adaptor": "return { status: 0, data: payload };"
+                    }
+                  }
+                }
+              ]
+            },
+            "selected": {
+              "actions": [
+                {
+                  "actionType": "custom",
+                  "script": "console.log('Selected' + event.data.data); //event.stopPropagation();"
+                },
+                {
+                  "actionType": "dialog",
+                  "dialog": {
+                    "title": "Edit Task - ${event.data.data.id}",
+                    "id": "edit-task-dialog",
+                    "body": [
+                      {
+                        "type": "form",
+                        "api": {
+                          "method": "patch",
+                          "url": "/api/collections/tasks/records/${event.data.data.id}",
+                          "headers": {
+                            "Authorization": "${ls:pb_auth.token}"
+                          },
+                          "adaptor": "return { status: 0, data: payload };"
+                        },
+                        "controls": [
+                          {
+                            "type": "text",
+                            "name": "type",
+                            "label": "Type",
+                            "value": "${event.data.data.type}"
+                          },
+                          {
+                            "type": "date",
+                            "name": "duedate",
+                            "label": "Due Date",
+                            "value": "${event.data.data.duedate}",
+                            "valueFormat": "YYYY-MM-DD HH:mm:ss.SSS[Z]",
+                            "format": "YYYY-MM-DD HH:mm:ss.SSS[Z]"
+                          },
+                          {
+                            "type": "select",
+                            "name": "status",
+                            "label": "Status",
+                            "value": "${event.data.data.status}",
+                            "options": [
+                              {
+                                "label": "Todo",
+                                "value": "todo"
+                              },
+                              {
+                                "label": "In Progress",
+                                "value": "doing"
+                              },
+                              {
+                                "label": "Done",
+                                "value": "done"
+                              }
+                            ]
+                          }
+                        ],
+                        "actions": [
+                          {
+                            "type": "submit",
+                            "label": "Save",
+                            "level": "primary"
+                          },
+                          {
+                            "type": "button",
+                            "label": "Cancel",
+                            "actionType": "cancel"
+                          }
+                        ],
+                        "reload": "tasks-kanban",
+                        "closeOnSuccess": true
+                      },
+                      {
+                        "type": "divider"
+                      },
+                      {
+                        "type": "button",
+                        "label": "Task löschen",
+                        "level": "danger",
+                        "actionType": "ajax",
+                        "className": "m-l-sm",
+                        "api": {
+                          "method": "delete",
+                          "url": "/api/collections/tasks/records/${event.data.data.id}",
+                          "headers": {
+                            "Authorization": "${ls:pb_auth.token}"
+                          },
+                          "adaptor": "return { status: 0, data: payload };"
+                        },
+                        "feedback": false,
+                        "close": true,
+                        "reload": "tasks-kanban"
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "button",
+          "label": "Hinzufügen",
+          "level": "primary",
+          "onEvent": {
+            "click": {
+              "actions": [
+                {
+                  "actionType": "ajax",
+                  "args": {
+                    "api": {
+                      "method": "post",
+                      "url": "/api/collections/tasks/records",
+                      "headers": {
+                        "Authorization": "${ls:pb_auth.token}"
+                      },
+                      "data": {
+                        "status": "todo",
+                        "type": "text"
+                      },
+                      "adaptor": "return { status: 0, data: payload };"
+                    },
+                    "reload": "tasks-kanban"
+                  }
+                },
+                {
+                  "actionType": "setValue",
+                  "componentId": "tasks-kanban",
+                  "args": {
+                    "value": {
+                      "items": "${ CONCAT(items, { id: event.data.responseResult.responseData.id, status: 'todo', type: 'text'}) }"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "actions": []
+    }
+  ]
+}

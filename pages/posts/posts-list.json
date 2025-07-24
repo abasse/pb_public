@@ -1,0 +1,162 @@
+{
+  "type": "page",
+  "title": "Posts",
+  "remark": null,
+  "name": "page-demo",
+  "toolbar": [
+    {
+      "type": "button",
+      "actionType": "link",
+      "link": "/posts/new",
+      "label": "Neuer Eintrag",
+      "primary": true
+    }
+  ],
+  "body": [
+    {
+      "type": "crud",
+      "name": "sample",
+      "api": {
+        "method": "get",
+        "url": "/api/collections/posts/records?expand=authors&sort=-pubdate&filter=(title~'${keywords}')",
+        "headers": {
+          "Authorization": "${ls:pb_auth.token}"
+        }
+      },
+      "syncLocation": false,
+      "filter": {
+        "title": "",
+        "mode": "inline",
+        "wrapWithPanel": false,
+        "submitText": "",
+        "controls": [
+          {
+            "type": "text",
+            "name": "keywords",
+            "placeholder": "Nach Stichwort suchen",
+            "addOn": {
+              "label": "Suchen",
+              "type": "submit",
+              "className": "btn-success"
+            },
+            "clearable": true
+          }
+        ],
+        "className": "m-b-sm"
+      },
+      "bulkActions": [
+        {
+          "label": "Stapelbearbeitung",
+          "type": "button",
+          "actionType": "dialog",
+          "level": "primary",
+          "dialog": {
+            "title": "Stapelbearbeitung",
+            "name": "sample-bulk-edit",
+            "body": {
+              "type": "form",
+              "api": "${API_HOST}/api/amis-mock/sample/bulkUpdate2",
+              "controls": [
+                {
+                  "type": "text",
+                  "name": "engine",
+                  "label": "Engine"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "label": "Stapel löschen",
+          "type": "button",
+          "level": "danger",
+          "actionType": "ajax",
+          "api": "delete:${API_HOST}/api/amis-mock/sample/$ids",
+          "confirmText": "Möchten Sie wirklich stapelweise löschen?"
+        }
+      ],
+      "columns": [
+        {
+          "name": "id",
+          "label": "ID"
+        },
+        {
+          "name": "title",
+          "label": "Title",
+          "width": 200
+        },
+        {
+          "name": "text",
+          "label": "Text"
+        },
+        {
+          "name": "published",
+          "label": "Published",
+          "type": "tpl",
+          "tpl": "${published ? 'Yes' : 'No'}"
+        },
+        {
+          "name": "pubdate",
+          "label": "Publication Date"
+        },
+        {
+          "name": "authors",
+          "label": "Authors",
+          "type": "tpl",
+          "tpl": "${ ARRAYMAP(expand.authors, a => ' ' + a.name)}"
+        },
+        {
+          "type": "operation",
+          "label": "Aktion",
+          "width": "",
+          "buttons": [
+            {
+              "type": "button-group",
+              "buttons": [
+                {
+                  "type": "button",
+                  "label": "Anzeigen",
+                  "level": "primary",
+                  "actionType": "link",
+                  "link": "/posts/${id}"
+                },
+                {
+                  "type": "button",
+                  "label": "Bearbeiten",
+                  "level": "info",
+                  "actionType": "link",
+                  "link": "/posts/${id}/edit"
+                },
+                {
+                  "type": "button",
+                  "label": "Löschen",
+                  "level": "danger",
+                  "actionType": "ajax",
+                  "confirmText": "Sind Sie sicher, dass Sie löschen möchten?",
+                  "api": {
+                      "method": "delete",
+                      "url": "/api/collections/posts/records/${id}",
+                      "headers": {
+                        "Authorization": "${ls:pb_auth.token}"
+                      }
+                    }
+                }
+              ]
+            }
+          ],
+          "placeholder": "-",
+          "fixed": "right"
+        }
+      ],
+      "affixHeader": true,
+      "columnsTogglable": "auto",
+      "placeholder": "Keine Daten vorhanden",
+      "tableClassName": "table-db table-striped",
+      "headerClassName": "crud-table-header",
+      "footerClassName": "crud-table-footer",
+      "toolbarClassName": "crud-table-toolbar",
+      "combineNum": 0,
+      "bodyClassName": "panel-default"
+    }
+  ]
+}

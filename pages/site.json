@@ -1,0 +1,168 @@
+{
+  "status": 0,
+  "msg": "",
+  "data": {
+    "totalposts": 1111,
+    "pages": [
+      {
+        "label": "Home",
+        "url": "/",
+        "redirect": "/index/1"
+      },
+      {
+        "label": "Examples",
+        "children": [
+          {
+            "label": "Page A",
+            "url": "index",
+            "schema": {
+              "type": "page",
+              "title": "Page A",
+              "body": "Page A"
+            },
+            "children": [
+              {
+                "label": "Page A-1",
+                "url": "1",
+                "schema": {
+                  "type": "page",
+                  "title": "Page A-1",
+                  "body": "Page A-1"
+                }
+              },
+              {
+                "label": "Page A-2",
+                "url": "2",
+                "schema": {
+                  "type": "page",
+                  "title": "Page A-2",
+                  "body": "Page A-2"
+                }
+              },
+              {
+                "label": "Page A-3",
+                "url": "3",
+                "schema": {
+                  "type": "page",
+                  "title": "Page A-3",
+                  "body": "Page A-3"
+                }
+              }
+            ]
+          },
+          {
+            "label": "Page B",
+            "badge": 3,
+            "badgeClassName": "bg-info",
+            "schema": {
+              "type": "page",
+              "title": "Page B",
+              "body": "Page B"
+            }
+          },
+          {
+            "label": "Page C",
+            "schema": {
+              "type": "page",
+              "title": "Page C",
+              "body": "Page C"
+            }
+          },
+          {
+            "label": "Posts",
+            "badge": "${totalposts}",
+            "url": "/posts",
+            "rewrite": "/posts/list",
+            "icon": "fa fa-file-text",
+            "children": [
+              {
+                "label": "Alle Einträge",
+                "url": "/posts/list",
+                "icon": "fa fa-list",
+                "schemaApi": "get:/pages/posts/posts-list.json"
+              },
+              {
+                "label": "Neuer Eintrag",
+                "url": "/posts/new",
+                "icon": "fa fa-plus",
+                "schemaApi": "get:/pages/posts/posts-new.json"
+              },
+              {
+                "label": "View",
+                "url": "/posts/:id",
+                "schemaApi": "get:/pages/posts/posts-view.json"
+              },
+              {
+                "label": "Edit",
+                "url": "/posts/:id/edit",
+                "schemaApi": "get:/pages/posts/posts-edit.json"
+              }
+            ]
+          },
+           {
+            "label": "Tasks",
+            "badge": "",
+            "url": "/tasks",
+            "rewrite": "/tasks/list",
+            "icon": "fa fa-cube",
+            "children": [
+              {
+                "label": "Alle Tasks",
+                "url": "/tasks/list",
+                "icon": "fa fa-list",
+                "schemaApi": "get:/pages/tasks/tasks-list.json"
+              },
+              {
+                "label": "Kanban",
+                "url": "/tasks/kanban",
+                "icon": "fa fa-list",
+                "schemaApi": "get:/pages/tasks/tasks-kanban.json"
+              },
+              {
+                "label": "Neuer Task",
+                "url": "/tasks/new",
+                "icon": "fa fa-plus",
+                "schemaApi": "get:/pages/tasks/tasks-new.json"
+              },
+              {
+                "label": "View",
+                "url": "/tasks/:id",
+                "schemaApi": "get:/pages/tasks/tasks-view.json"
+              },
+              {
+                "label": "Edit",
+                "url": "/tasks/:id/edit",
+                "schemaApi": "get:/pages/tasks/tasks-edit.json"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Group 2",
+        "children": [
+          {
+            "label": "User Management",
+            "schema": {
+              "type": "page",
+              "title": "User Management",
+              "body": "Page C"
+            }
+          },
+          {
+            "label": "External Link",
+            "link": "https://andrebasse.de"
+          },
+          {
+            "label": "Department Management",
+            "schemaApi": "${API_HOST}/api/amis-mock/mock2/service/form?tpl=tpl3"
+          },
+          {
+            "label": "JSONP Example",
+            "schemaApi": "jsonp:/pages/jsonp.js?callback=jsonpCallback"
+          }
+        ]
+      }
+    ]
+  }
+}

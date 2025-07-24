@@ -1,0 +1,62 @@
+{
+    "type": "page",
+    "title": "New Post",
+    "remark": null,
+    "toolbar": [
+      {
+        "type": "button",
+        "actionType": "link",
+        "link": "/posts/list",
+        "label": "Zurück zur Liste"
+      }
+    ],
+    "body": [
+        {
+            "type": "form",
+            "title": "New",
+            "debug": false,
+            "api": {
+                "method": "post",
+                "url": "/api/collections/posts/records",
+                "headers": {
+                    "Authorization": "${ls:auth.token}"
+                },
+                "messages": {
+                    "success": "Saved",
+                    "failed": "Failed!"
+                }
+            },
+            "mode": "horizontal",
+            "body": [
+                {
+                    "type": "input-text",
+                    "name": "title",
+                    "label": "Title"
+                },
+                {
+                    "name": "text",
+                    "type": "textarea",
+                    "label": "Text"
+                },
+                {
+                    "name": "published",
+                    "type": "switch",
+                    "label": "Published"
+                },
+                {
+                    "type": "input-datetime",
+                    "name": "pubdate",
+                    "label": "Pubdate",
+                    "format": "YYYY-MM-DD HH:mm:ss.000Z"
+                }
+            ],
+            "actions": [
+                {
+                    "type": "submit",
+                    "label": "Save",
+                    "level": "primary"
+                }
+            ]
+        }
+    ]
+}

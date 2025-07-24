@@ -1,0 +1,47 @@
+{
+  "type": "page",
+  "title": "Details ${params.id}",
+  "remark": null,
+  "toolbar": [
+    {
+      "type": "button",
+      "actionType": "link",
+      "link": "/posts/list",
+      "label": "Zurück zur Liste"
+    }
+  ],
+  "body": [
+    {
+      "type": "form",
+      "title": "Details",
+      "initApi": {
+                "url": "/api/collections/posts/records/${params.id}",
+                "headers": {
+                    "Authorization": "${ls:auth.token}"}},
+      "controls": [
+        {
+          "type": "static",
+          "name": "title",
+          "label": "Titel"
+        },
+        {
+          "type": "divider"
+        },
+        {
+          "type": "static",
+          "name": "text",
+          "label": "Text"
+        },
+        {
+          "type": "divider"
+        },
+        {
+          "type": "static",
+          "name": "published",
+          "label": "Pubihed"
+        }
+      ],
+      "actions":[]
+    }
+  ]
+}

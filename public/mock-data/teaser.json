@@ -1,0 +1,31 @@
+{
+    "status": 0,
+    "msg": "",
+    "data": {
+        "title": "Unser Jahresrückblick 2022",
+        "topic": [
+            {
+                "reference": {
+                    "collection": "topic",
+                    "id": "6a558b79-0001-0010-0000-000000019640"
+                }
+            }
+        ],
+        "teasers": [
+            {
+                "article": [
+                    {
+                        "reference": {
+                            "collection": "article",
+                            "id": "2a3c589a-b3fd-495c-be49-604dcd30801b"
+                        }
+                    }
+                ],
+                "layout": "xl"
+            }
+        ],
+        "type": "topic",
+        "visibility": "all",
+        "width": "8/12"
+    }
+}

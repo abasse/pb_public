@@ -1,0 +1,643 @@
+{
+    "blocks": [
+        {
+            "articles": [
+                {
+                    "reference": {
+                        "collection": "article",
+                        "id": "b6cb0be9-d7c7-4c47-98ff-fe3c37cbab63"
+                    }
+                }
+            ],
+            "enabled": true,
+            "scroll_live_preview_id": "83d50535-8428-4ba4-8d49-9fa9d134e3e1",
+            "type": "breakinglead"
+        },
+        {
+            "enabled": true,
+            "scroll_live_preview_id": "64e0ec0b-fd02-49e9-a11c-ac2cd36443b8",
+            "teasers": [
+                {
+                    "article": [
+                        {
+                            "reference": {
+                                "collection": "article",
+                                "id": "9f1a43cd-0002-0001-0000-000169437192"
+                            }
+                        }
+                    ],
+                    "layout": "xxl"
+                },
+                {
+                    "article": [
+                        {
+                            "reference": {
+                                "collection": "article",
+                                "id": "b382a2ad-0002-0001-0000-000167158436"
+                            }
+                        }
+                    ],
+                    "layout": "s"
+                },
+                {
+                    "article": [
+                        {
+                            "reference": {
+                                "collection": "article",
+                                "id": "e58bc77f-0002-0001-0000-000160003313"
+                            }
+                        }
+                    ],
+                    "layout": "s"
+                },
+                {
+                    "article": [
+                        {
+                            "reference": {
+                                "collection": "article",
+                                "id": "0ac78449-0002-0001-0000-000156133551"
+                            }
+                        }
+                    ],
+                    "layout": "s"
+                },
+                {
+                    "article": [
+                        {
+                            "reference": {
+                                "collection": "article",
+                                "id": "80cc6cf2-0002-0001-0000-000176321249"
+                            }
+                        }
+                    ],
+                    "layout": "m-wide"
+                },
+                {
+                    "article": [
+                        {
+                            "reference": {
+                                "collection": "article",
+                                "id": "e78719a3-0002-0001-0000-000007966959"
+                            }
+                        }
+                    ],
+                    "layout": "s"
+                }
+            ],
+            "title": "Themenblock",
+            "topic": [
+                {
+                    "reference": {
+                        "collection": "topic",
+                        "id": "fda685e3-0001-0010-0000-000000013507"
+                    }
+                }
+            ],
+            "type": "topic",
+            "visibility": "all",
+            "width": "8/12"
+        },
+        {
+            "enabled": true,
+            "scroll_live_preview_id": "ea38d840-d2c7-4f8c-a707-5cdcaf900b11",
+            "teasers": [
+                {
+                    "article": [
+                        {
+                            "reference": {
+                                "collection": "article",
+                                "id": "4497f2c0-0002-0001-0000-000167158424"
+                            }
+                        }
+                    ],
+                    "show_image": true
+                },
+                {
+                    "article": [
+                        {
+                            "reference": {
+                                "collection": "article",
+                                "id": "0e79764c-0002-0001-0000-000159597591"
+                            }
+                        }
+                    ],
+                    "show_image": false
+                },
+                {
+                    "article": [
+                        {
+                            "reference": {
+                                "collection": "article",
+                                "id": "f96c2621-0002-0001-0000-000159597583"
+                            }
+                        }
+                    ],
+                    "show_image": false
+                },
+                {
+                    "article": [
+                        {
+                            "reference": {
+                                "collection": "article",
+                                "id": "7999fef7-0002-0001-0000-000159597577"
+                            }
+                        }
+                    ],
+                    "show_image": false
+                }
+            ],
+            "type": "shortnews",
+            "width": "8/12"
+        },
+        {
+            "enabled": true,
+            "teasers": [
+                {
+                    "article": [
+                        {
+                            "reference": {
+                                "collection": "article",
+                                "id": "e69e65fb-b3dd-42fb-a2e9-befee019d2f5"
+                            }
+                        }
+                    ],
+                    "layout": "xxl"
+                },
+                {
+                    "article": [
+                        {
+                            "reference": {
+                                "collection": "article",
+                                "id": "de06b49d-966f-47af-80b6-e6dce9b985e7"
+                            }
+                        }
+                    ],
+                    "layout": "m"
+                },
+                {
+                    "article": [
+                        {
+                            "reference": {
+                                "collection": "article",
+                                "id": "260ba433-0002-0001-0000-000176805561"
+                            }
+                        }
+                    ],
+                    "layout": "m"
+                },
+                {
+                    "article": [
+                        {
+                            "reference": {
+                                "collection": "article",
+                                "id": "18b4abfd-0002-0001-0000-000177062078"
+                            }
+                        }
+                    ],
+                    "layout": "l"
+                }
+            ],
+            "title": "Das Beste von SPIEGEL+",
+            "topic": [],
+            "type": "topic",
+            "width": "8/12"
+        },
+        {
+            "enabled": true,
+            "scroll_live_preview_id": "29fe0fb1-a472-49a5-a1f6-459c57e03663",
+            "teasers": [
+                {
+                    "article": [
+                        {
+                            "reference": {
+                                "collection": "article",
+                                "id": "d3b9a7a1-9235-4bdf-b07b-98dbf3a76fae"
+                            }
+                        }
+                    ],
+                    "layout": "s-wide-title"
+                },
+                {
+                    "article": [
+                        {
+                            "reference": {
+                                "collection": "article",
+                                "id": "0e79764c-0002-0001-0000-000159597591"
+                            }
+                        }
+                    ],
+                    "layout": "s-title"
+                },
+                {
+                    "article": [
+                        {
+                            "reference": {
+                                "collection": "article",
+                                "id": "4497f2c0-0002-0001-0000-000167158424"
+                            }
+                        }
+                    ],
+                    "layout": "xxl-title"
+                },
+                {
+                    "article": [
+                        {
+                            "reference": {
+                                "collection": "article",
+                                "id": "f96c2621-0002-0001-0000-000159597583"
+                            }
+                        }
+                    ],
+                    "layout": "s-title"
+                },
+                {
+                    "article": [
+                        {
+                            "reference": {
+                                "collection": "article",
+                                "id": "75d6c622-7c34-4f9b-9eb8-87833641f3e9"
+                            }
+                        }
+                    ],
+                    "layout": "s-wide-title"
+                }
+            ],
+            "title": "Titelblock",
+            "type": "title"
+        },
+        {
+            "contentbox": [
+                {
+                    "reference": {
+                        "collection": "contentbox",
+                        "id": "10a4a35c-09d9-4230-8cdf-a7db13ad27ae"
+                    }
+                }
+            ],
+            "enabled": true,
+            "scroll_live_preview_id": "51903ad5-0617-46ad-bc7c-ae0ff35a6794",
+            "type": "contentbox",
+            "width": "full"
+        },
+        {
+            "enabled": true,
+            "scroll_live_preview_id": "80de50e3-6c0e-4a3a-9c86-b9c8ff3b3c4c",
+            "type": "sportsdata",
+            "url": "https://sportdaten.spiegel.de/iframe/top-matches-slider/topspiele/",
+            "width": "full"
+        },
+        {
+            "enabled": true,
+            "omnystudio_program_id": "d041f8f0-cac9-4150-aabf-abc000ffb012",
+            "scroll_live_preview_id": "16cdebb3-9fde-4d3f-a0f7-a5bb06a54cbe",
+            "size": "l",
+            "source": "omnystudio_program_id",
+            "type": "podlove",
+            "width": "full"
+        },
+        {
+            "enabled": true,
+            "external_data": [
+                {
+                    "reference": {
+                        "collection": "external",
+                        "id": "8da6e9d8-bf0d-42d9-bc50-bf7de3859ceb"
+                    }
+                }
+            ],
+            "require_consent": false,
+            "scroll_live_preview_id": "190357cf-144d-4b52-b76b-ffe0c97c33d2",
+            "title": "iFrame",
+            "type": "iframe",
+            "width": "full"
+        },
+        {
+            "enabled": true,
+            "id": "QpcnF",
+            "scroll_live_preview_id": "8fddfe49-8110-405b-967d-610103c0475d",
+            "title": "Datawrapper",
+            "type": "datawrapper",
+            "width": "full"
+        },
+        {
+            "enabled": true,
+            "scroll_live_preview_id": "7a9ba007-0cd4-470e-8aae-48b5d9a1ab2f",
+            "title": "Podcastslider",
+            "topic": [
+                {
+                    "reference": {
+                        "collection": "topic",
+                        "id": "4e8c1cbf-0001-0010-0000-000000017795"
+                    }
+                }
+            ],
+            "topics": [
+                {
+                    "image": [
+                        {
+                            "reference": {
+                                "collection": "image",
+                                "id": "1fda6757-543c-4946-aca4-97b191df7baa"
+                            }
+                        }
+                    ],
+                    "topic": [
+                        {
+                            "reference": {
+                                "collection": "topic",
+                                "id": "9ea063bf-0001-0010-0000-000000019056"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "image": [
+                        {
+                            "reference": {
+                                "collection": "image",
+                                "id": "748dc6bf-3230-4eb9-985a-c6445d9b5e40"
+                            }
+                        }
+                    ],
+                    "topic": [
+                        {
+                            "reference": {
+                                "collection": "topic",
+                                "id": "b662ad7d-0001-0010-0000-000000031459"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "topic": [
+                        {
+                            "reference": {
+                                "collection": "topic",
+                                "id": "b264c7cc-0001-0010-0000-000000013194"
+                            }
+                        }
+                    ]
+                }
+            ],
+            "type": "podcastslider"
+        },
+        {
+            "enabled": true,
+            "scroll_live_preview_id": "73af613f-eb34-4450-a794-dbdf125a8ff5",
+            "type": "stocks"
+        },
+        {
+            "articles": [
+                {
+                    "reference": {
+                        "collection": "article",
+                        "id": "f330ba36-a62c-498d-9316-172ffc1d10cb"
+                    }
+                }
+            ],
+            "enabled": true,
+            "image": [
+                {
+                    "reference": {
+                        "collection": "image",
+                        "id": "46cb5427-ad03-4ce8-9736-74172fcf39c0"
+                    }
+                }
+            ],
+            "scroll_live_preview_id": "c0e408a7-2038-4442-956a-385364479325",
+            "type": "podcastbox",
+            "width": "full"
+        },
+        {
+            "article": [
+                {
+                    "reference": {
+                        "collection": "article",
+                        "id": "b6cb0be9-d7c7-4c47-98ff-fe3c37cbab63"
+                    }
+                }
+            ],
+            "category": "Essen_Trinken",
+            "enabled": true,
+            "jsonSource": "index",
+            "scroll_live_preview_id": "fb4e8f09-e9de-40e9-b62e-bd2c844235ec",
+            "title": "Bestsellerslider",
+            "type": "bestsellerslider"
+        },
+        {
+            "channels": [
+                {
+                    "channel": {
+                        "id": "22",
+                        "slug": "kultur",
+                        "sub_channel": {
+                            "id": "0",
+                            "slug": "kultur",
+                            "title": "default"
+                        },
+                        "title": "Kultur"
+                    }
+                }
+            ],
+            "enabled": true,
+            "scroll_live_preview_id": "36fa23e0-bcbd-404d-b7be-651000a4ac9a",
+            "teasers": [
+                {
+                    "article": [
+                        {
+                            "reference": {
+                                "collection": "article",
+                                "id": "80cb7b3d-c605-469d-b19c-41ac20dab396"
+                            }
+                        }
+                    ],
+                    "layout": "classic"
+                },
+                {
+                    "article": [
+                        {
+                            "reference": {
+                                "collection": "article",
+                                "id": "ec72cd7c-82f0-4d93-b6be-fe7a950ecfd6"
+                            }
+                        }
+                    ],
+                    "layout": "classic"
+                },
+                {
+                    "article": [
+                        {
+                            "reference": {
+                                "collection": "article",
+                                "id": "60f609f7-1582-4ccf-a068-45b3b256dad3"
+                            }
+                        }
+                    ],
+                    "layout": "classic"
+                },
+                {
+                    "article": [
+                        {
+                            "reference": {
+                                "collection": "article",
+                                "id": "2a3c589a-b3fd-495c-be49-604dcd30801b"
+                            }
+                        }
+                    ],
+                    "layout": "classic"
+                }
+            ],
+            "title": "Highlightblock",
+            "topic": [
+                {
+                    "reference": {
+                        "collection": "topic",
+                        "id": "524876bf-0001-0010-0000-000000028176"
+                    }
+                }
+            ],
+            "type": "highlight"
+        },
+        {
+            "enabled": true,
+            "scroll_live_preview_id": "a1a8d884-37f8-4386-b596-5cb49757a0ac",
+            "showStocks": false,
+            "sponsored": [
+                {
+                    "article": [
+                        {
+                            "reference": {
+                                "collection": "article",
+                                "id": "3788d5f7-0002-0001-0000-000197718666"
+                            }
+                        }
+                    ]
+                }
+            ],
+            "tests_bestseller": [
+                {
+                    "teaser": [
+                        {
+                            "reference": {
+                                "collection": "article",
+                                "id": "b556dc7b-e5a2-483c-8a94-86b50d1bcef5"
+                            }
+                        }
+                    ]
+                }
+            ],
+            "title": "Channeblock",
+            "type": "channel"
+        },
+        {
+            "articles": [
+                {
+                    "reference": {
+                        "collection": "article",
+                        "id": "03fb8078-9e18-4bd0-a433-2208a5611c17"
+                    }
+                },
+                {
+                    "reference": {
+                        "collection": "article",
+                        "id": "2063c77c-3863-4058-aaa2-db86803f3f45"
+                    }
+                },
+                {
+                    "reference": {
+                        "collection": "article",
+                        "id": "7999fef7-0002-0001-0000-000159597577"
+                    }
+                }
+            ],
+            "enabled": true,
+            "scroll_live_preview_id": "a9f541a9-5427-480a-955e-d0178f6158f2",
+            "type": "adblock"
+        },
+        {
+            "enabled": true,
+            "scroll_live_preview_id": "8440dcea-ac77-406c-bc4d-15553417de8d",
+            "show_periodical_nav_bar": true,
+            "teasers": [
+                {
+                    "layout": "hero",
+                    "periodical": [
+                        {
+                            "reference": {
+                                "collection": "periodical",
+                                "id": "d5f53ba5-783b-4064-b46a-13137b8a3fed"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "issue": [
+                        {
+                            "reference": {
+                                "collection": "issue",
+                                "id": "fb336a28-0002-0003-0000-000000420181"
+                            }
+                        }
+                    ],
+                    "layout": "classic"
+                },
+                {
+                    "issue": [
+                        {
+                            "reference": {
+                                "collection": "issue",
+                                "id": "a966e837-0002-0003-0000-000000520182"
+                            }
+                        }
+                    ],
+                    "layout": "classic"
+                }
+            ],
+            "type": "issue"
+        },
+        {
+            "articles": [
+                {
+                    "reference": {
+                        "collection": "article",
+                        "id": "908288e7-0002-0001-0000-000138982934"
+                    }
+                },
+                {
+                    "reference": {
+                        "collection": "article",
+                        "id": "05052fab-0002-0001-0000-000189635060"
+                    }
+                },
+                {
+                    "reference": {
+                        "collection": "article",
+                        "id": "d38ca3b1-f60c-4213-b16d-181cc35f7f26"
+                    }
+                },
+                {
+                    "reference": {
+                        "collection": "article",
+                        "id": "bc07e451-9854-40b8-bbe9-175bceaa89e9"
+                    }
+                }
+            ],
+            "enabled": true,
+            "scroll_live_preview_id": "df853547-2b56-4824-af4c-5fd3a4a961a5",
+            "type": "deinspiegel"
+        }
+    ],
+    "collection": "homepage",
+    "created_at": 1669821420,
+    "created_by": "wiebkevogel",
+    "domain": "spon",
+    "editor": "wiebkevogel",
+    "id": "0dc598de-e93e-4868-9016-9b2162b23281",
+    "last_modified": 1669901596,
+    "publish_date": 1669821420,
+    "published": false,
+    "slug": "homepage-block-test",
+    "title": "Homepage Block Test",
+    "updated_at": 1669901596,
+    "updated_by": "wiebkevogel"
+}

@@ -1,0 +1,25 @@
+{
+    "status": 0,
+    "msg": "ok",
+    "data": {
+        "count": 4,
+        "rows": [
+            {
+                "title": "DER SPIEGEL",
+                "id": "66f65547-2923-4859-a8e8-a1ae39e5ef5b"
+            },
+            {
+                "title": "SPIEGEL Geld",
+                "id": "d5f53ba5-783b-4064-b46a-13137b8a3fed"
+            },
+            {
+                "title": "SPIEGEL Chronik",
+                "id": "351b0306-a989-4479-856d-d636762604a9"
+            },
+            {
+                "title": "SPIEGEL Leben",
+                "id": "b41a8c07-b118-41d3-b589-898324374457"
+            }
+        ]
+    }
+}

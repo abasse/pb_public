@@ -1,0 +1,113 @@
+{
+  "type": "page",
+  "title": "Tasks",
+  "remark": null,
+  "name": "task-page",
+  "toolbar": [
+    {
+      "type": "button",
+      "actionType": "link",
+      "link": "/tasks/new",
+      "label": "Neuer Task",
+      "primary": true
+    }
+  ],
+  "body": [
+    {
+      "type": "crud",
+      "name": "tasks",
+      "api": {
+        "method": "get",
+        "url": "/api/collections/tasks/records?expand=user&sort=-duedate&filter=(type~'${keywords}')",
+        "headers": {
+          "Authorization": "${ls:pb_auth.token}"
+        }
+      },
+      "syncLocation": false,
+      "filter": {
+        "title": "",
+        "mode": "inline",
+        "wrapWithPanel": false,
+        "submitText": "",
+        "controls": [
+          {
+            "type": "text",
+            "name": "keywords",
+            "placeholder": "Nach Stichwort suchen",
+            "addOn": {
+              "label": "Suchen",
+              "type": "submit",
+              "className": "btn-success"
+            },
+            "clearable": true
+          }
+        ],
+        "className": "m-b-sm"
+      },
+      "bulkActions": [
+        {
+          "label": "Stapelbearbeitung",
+          "type": "button",
+          "actionType": "dialog",
+          "level": "primary",
+          "dialog": {
+            "title": "Stapelbearbeitung",
+            "name": "sample-bulk-edit",
+            "body": {
+              "type": "form",
+              "api": "${API_HOST}/api/amis-mock/sample/bulkUpdate2",
+              "controls": [
+                {
+                  "type": "text",
+                  "name": "engine",
+                  "label": "Engine"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "label": "Stapel löschen",
+          "type": "button",
+          "level": "danger",
+          "actionType": "ajax",
+          "api": "delete:${API_HOST}/api/amis-mock/sample/$ids",
+          "confirmText": "Möchten Sie wirklich stapelweise löschen?"
+        }
+      ],
+      "columns": [
+        {
+          "name": "id",
+          "label": "ID"
+        },
+        {
+          "name": "type",
+          "label": "Type",
+          "width": 200
+        },
+       {
+          "name": "status",
+          "label": "Status",
+          "width": 200
+        },
+        {
+          "name": "duedate",
+          "label": "Due Date"
+        },
+        {
+          "name": "expand.user.name",
+          "label": "User"
+        }
+      ],
+      "affixHeader": true,
+      "columnsTogglable": "auto",
+      "placeholder": "Keine Daten vorhanden",
+      "tableClassName": "table-db table-striped",
+      "headerClassName": "crud-table-header",
+      "footerClassName": "crud-table-footer",
+      "toolbarClassName": "crud-table-toolbar",
+      "combineNum": 0,
+      "bodyClassName": "panel-default"
+    }
+  ]
+}

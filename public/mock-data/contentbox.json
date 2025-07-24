@@ -1,0 +1,29 @@
+{
+    "status": 0,
+    "msg": "ok",
+    "data": {
+        "count": 5,
+        "rows": [
+            {
+                "title": "Corona-Update 13.04.21",
+                "id": "10a4a35c-09d9-4230-8cdf-a7db13ad27ae"
+            },
+            {
+                "title": "Mit Heise",
+                "id": "a413b8ad-f657-4a7f-adb5-d107b5bb1fae"
+            },
+            {
+                "title": "Dies ist eine Contentbox",
+                "id": "7dc4e38b-69be-4e88-8bdc-b23040b49c22"
+            },
+            {
+                "title": "Zur Person Kate Darling",
+                "id": "77c6173f-b414-4cff-9b6e-018a3ac1510c"
+            },
+            {
+                "title": "SPIEGEL Bestseller 1/2021 Heftkasten",
+                "id": "c22fa86e-03e5-4fbf-95fa-be25a6a5ec4a"
+            }
+        ]
+    }
+}

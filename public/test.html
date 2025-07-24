@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>PocketBase Realtime Example</title>
+</head>
+<body>
+  <h1>Realtime Events</h1>
+  <ul id="events"></ul>
+
+  <script type="module">
+    // Import PocketBase JS SDK
+    import PocketBase from 'https://esm.sh/pocketbase';
+
+    // Initialize PocketBase client
+    const pb = new PocketBase('http://127.0.0.1:8090');
+
+    // Authenticate if needed (optional - public collections work without auth)
+    await pb.collection('users').authWithPassword('andre.basse@gmail.com', 'Hamburg123');
+
+
+    
+    // Subscribe to real-time changes for the "messages" collection
+    pb.collection('tasks').subscribe('*', e => {
+      console.log('Realtime event:', e);
+
+      // Display event in the DOM
+      const li = document.createElement('li');
+      li.textContent = `Action: ${e.action}, Record ID: ${e.record.id}`;
+      document.getElementById('events').appendChild(li);
+    });
+
+    // Optional: handle unsubscribe on unload
+    window.addEventListener('beforeunload', () => {
+      pb.collection('tasks').unsubscribe('*');
+    });
+  </script>
+</body>
+</html>

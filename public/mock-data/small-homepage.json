@@ -1,0 +1,104 @@
+{
+    "blocks": [
+        {
+            "enabled": true,
+            "scroll_live_preview_id": "92b610d2-e22d-4b13-a301-606d020ed4d8",
+            "teasers": [
+                {
+                    "article": [
+                        {
+                            "reference": {
+                                "collection": "article",
+                                "id": "1ccd3d9c-cabb-4608-a17c-850cdc998b25"
+                            }
+                        }
+                    ],
+                    "layout": "xxl"
+                },
+                {
+                    "article": [
+                        {
+                            "reference": {
+                                "collection": "article",
+                                "id": "ac8fb3fa-dee5-4842-9c6b-13df0ed8de64"
+                            }
+                        }
+                    ],
+                    "layout": "s"
+                },
+                {
+                    "article": [
+                        {
+                            "reference": {
+                                "collection": "article",
+                                "id": "4915a652-4fd2-4836-a152-6c1a5f22c032"
+                            }
+                        }
+                    ],
+                    "layout": "s"
+                },
+                {
+                    "article": [
+                        {
+                            "reference": {
+                                "collection": "article",
+                                "id": "051870ce-3b54-4c0c-89df-66eda7bf301a"
+                            }
+                        }
+                    ],
+                    "layout": "s"
+                }
+            ],
+            "title": "1. Titel",
+            "type": "topic",
+            "visibility": "all",
+            "width": "full"
+        },
+        {
+            "enabled": true,
+            "scroll_live_preview_id": "df877d3e-ed55-41bb-b3bb-345f586a349a",
+            "teasers": [
+                {
+                    "article": [
+                        {
+                            "reference": {
+                                "collection": "article",
+                                "id": "ac8fb3fa-dee5-4842-9c6b-13df0ed8de64"
+                            }
+                        }
+                    ],
+                    "layout": "m-wide"
+                },
+                {
+                    "article": [
+                        {
+                            "reference": {
+                                "collection": "article",
+                                "id": "1ccd3d9c-cabb-4608-a17c-850cdc998b25"
+                            }
+                        }
+                    ],
+                    "layout": "m-wide"
+                }
+            ],
+            "title": "2. Titel",
+            "type": "topic",
+            "visibility": "all",
+            "width": "8/12"
+        }
+    ],
+    "collection": "homepage",
+    "created_at": 1660824120,
+    "created_by": "wiebkevogel",
+    "domain": "spon",
+    "editor": "wiebkevogel",
+    "id": "363c9d90-5a54-4536-aadf-d44ae676018b",
+    "last_modified": 1668169809,
+    "publish_date": 1660824120,
+    "published": true,
+    "slug": "small-hp",
+    "test": "spon",
+    "title": "Small HP",
+    "updated_at": 1668169809,
+    "updated_by": "wiebkevogel"
+}

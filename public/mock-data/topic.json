@@ -1,0 +1,69 @@
+{
+    "status": 0,
+    "msg": "ok",
+    "data": {
+        "count": 8,
+        "rows": [
+            {
+                "title": "Amazon",
+                "id": "4e8c1cbf-0001-0010-0000-000000017795"
+            },
+            {
+                "title": "Alpen",
+                "id": "9ea063bf-0001-0010-0000-000000019056"
+            },
+            {
+                "title": "Dallas",
+                "id": "b662ad7d-0001-0010-0000-000000031459"
+            },
+            {
+                "title": "Eine Meldung und ihre Geschichte",
+                "id": "b264c7cc-0001-0010-0000-000000013194"
+            },
+            {
+                "title": "Eisenbahnbau",
+                "id": "6a558b79-0001-0010-0000-000000019640"
+            },
+            {
+                "title": "Allianz",
+                "id": "524876bf-0001-0010-0000-000000028176"
+            },
+            {
+                "title": "DDR",
+                "id": "fda685e3-0001-0010-0000-000000013507"
+            },
+            {
+                "title": "Adidas",
+                "id": "468a4885-0001-0010-0000-000000027702"
+            },
+            {
+                "title": "Podcast: Stimmenfang",
+                "id": "f317ebe9-0001-0010-0000-000000030816"
+            },
+            {
+                "title": "Podcast: Smarter leben",
+                "id": "f4661fbb-0001-0010-0000-000000033953"
+            },
+            {
+                "title": "Aachen",
+                "id": "eca37486-0001-0010-0000-000000030902"
+            },
+            {
+                "title": "Coronavirus",
+                "id": "b6ef8c95-7739-4315-8a05-55a244a100b0"
+            },
+            {
+                "title": "Republik 21",
+                "id": "4a4b70ae-2e68-4eb7-8a6a-f9d9711de690"
+            },
+            {
+                "title": "Klimakrise",
+                "id": "e4d9d867-0001-0010-0000-000000013113"
+            },
+            {
+                "title": "Leben",
+                "id": "a11d88e8-0001-0010-0000-000000033989"
+            }
+        ]
+    }
+}

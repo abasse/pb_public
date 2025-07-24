@@ -1,0 +1,33 @@
+{
+    "status": 0,
+    "msg": "ok",
+    "data": {
+        "count": 5,
+        "rows": [
+            {
+                "title": "Kontakt",
+                "id": "376fb4d4-db27-443b-8a84-f2e7a454cc2d"
+            },
+            {
+                "title": "Soundcloud IFrame: Job Podcast von bento - Verkaufsberaterin Nora, 27: Wie viel Schmuck kosten sollte und wie ehrlich sie beim Verkauf ist",
+                "id": "f4b5cb1e-9838-482a-927c-3d19c3e8578f"
+            },
+            {
+                "title": "Börsenkasten rechte Spalte",
+                "id": "ed21631e-ad58-4b6c-b637-26ee915f92ea"
+            },
+            {
+                "title": "Link zum Datenschutz",
+                "id": "ca4739de-663a-44ec-b0e6-5f5a2cb510f8"
+            },
+            {
+                "title": "SEO Test Web Component",
+                "id": "38151148-57be-458c-ba42-726e553b9d09"
+            },
+            {
+                "title": "Story Activator Test",
+                "id": "2cfe98e1-dd38-442b-9017-43e06c188b93"
+            }
+        ]
+    }
+}

@@ -1,0 +1,29 @@
+{
+    "status": 0,
+    "msg": "ok",
+    "data": {
+        "count": 5,
+        "rows": [
+            {
+                "title": "Fitzgeralds wildes Leben",
+                "id": "42e39533-0002-0002-0000-389824990016"
+            },
+            {
+                "title": "Augenblicke: Die Bilder des Tages",
+                "id": "199bba8b-0001-0002-0000-000000122824"
+            },
+            {
+                "title": "Cartoon des Tages",
+                "id": "3c261624-0001-0002-0000-000000142907"
+            },
+            {
+                "title": "Vivo X51 5G – Testfotos",
+                "id": "66f2a983-78ea-4d0c-a539-9ab37b9b5e6d"
+            },
+            {
+                "title": "Xiaomi Mi 11 – Testfotos",
+                "id": "cc838df9-d4e2-4e71-a567-52ed9bc07c48"
+            }
+        ]
+    }
+}

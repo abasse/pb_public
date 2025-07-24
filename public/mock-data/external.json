@@ -1,0 +1,21 @@
+{
+    "status": 0,
+    "msg": "ok",
+    "data": {
+        "count": 3,
+        "rows": [
+            {
+                "title": "Interactive",
+                "id": "8da6e9d8-bf0d-42d9-bc50-bf7de3859ceb"
+            },
+            {
+                "title": "Weltklimakonferenz",
+                "id": "3113a38d-5c74-4cfa-914f-7d1cea7837b6"
+            },
+            {
+                "title": "Ukraine",
+                "id": "1bcd35a6-3cec-4262-b1a6-75522286418f"
+            }
+        ]
+    }
+}

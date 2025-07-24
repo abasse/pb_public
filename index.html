@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="de-DE">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Pocketbase</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1"/>
+    <meta http-equiv="X-UA-Compatible" content="IE=Edge" />
+    <link rel="stylesheet" title="default" href="http://127.0.0.1:8090/dependencies/amis/sdk.css" />
+    <link rel="stylesheet" href="http://127.0.0.1:8090/dependencies/amis/helper.css" />
+    <link rel="stylesheet" href="http://127.0.0.1:8090/dependencies/amis/iconfont.css" />
+    <script src="http://127.0.0.1:8090//dependencies/amis/sdk.js"></script>
+    <script src="http://127.0.0.1:8090/dependencies/amis/locale/de-DE.js" type="modul"></script>
+    <script src="https://unpkg.com/history@4.10.1/umd/history.js"></script>
+    <!-- Include Babel Standalone for JSX support in components-->
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    <script type="text/babel" src="http://127.0.0.1:8090/components/KanbanBoard.js"></script>
+
+
+    <style>
+      html,
+      body,
+      .app-wrapper {
+        position: relative;
+        width: 100%;
+        height: 100%;
+        margin: 0;
+        padding: 0;
+      }
+
+      .cxd-Layout-asideWrap {
+            border-right: 1px solid #e8e9eb !important;
+}
+
+        .cxd-Layout-brand{
+               border-right: 1px solid #e8e9eb !important; 
+        }
+
+     .cxd-Layout-header{
+           border-bottom: 1px solid #e8e9eb !important; 
+        }
+    </style>
+  </head>
+  <body>
+    <div id="root" class="app-wrapper"></div>
+    <script type="module">
+
+        const schema = {
+            type: "app",
+            brandName: "App",
+            logo: "/public/logo.png",
+            api: '/pages/site.json',
+            header: {
+                "type": "flex",
+                "justify": "flex-end",
+                "className": "w-full",
+                "items": [
+                    {
+                        "type": "action",
+                        "body": {
+                            "type": "avatar",
+                            "icon": "fa fa-user",
+                            "size": "small",
+                        },
+                        "actionType": "dialog",
+                        "dialog": {
+                            "title": "Einstellungen für",
+                            "body": [
+                                {
+                                    "type": "tpl",
+                                    "tpl": "${ls:pb_auth.record.email}",
+                                },
+                                {
+                                    "type": "divider"
+                                },
+                                {
+                                    "label": "Logout",
+                                    "type": "button",
+                                    "onClick": "localStorage.removeItem('pb_auth'); window.location.href = 'http://127.0.0.1:8090/';"
+                                }
+                            ],
+                            "actions":[]
+                        }
+                    }
+                ]
+            }
+        };
+
+      const loginschema = {
+        "type": "page",
+        "style": {
+            "backgroundColor": "#f5f5f5",
+            "padding": "0 20px"
+        },
+        "body": {
+            "type": "container",
+            "style": {
+                "display": "flex",
+                "justifyContent": "center",
+                "alignItems": "center",
+                "height": "100vh",
+                "width": "100vw"
+            },
+            "body": [
+                {
+                    "type": "form",
+                    "title": "",
+                    "mode": "horizontal",
+                    "wrapWithPanel": true,
+                    "style": {
+                        "minWidth": "320px"
+                    },
+                    "api": {
+                        "method": "post",
+                        "url": "/api/collections/users/auth-with-password",
+                        "messages": {
+                            "failed": "Failed!"
+                        }
+                    },
+                    "horizontal": {
+                        "justify": true,
+                        "left": 3,
+                        "right": 9
+                    },
+                    "body": [
+                        {
+                            "type":"html",
+                            "html": "<h3 class='mb-16 font-bold text-2xl'>amis Login</h3>",
+                            "style": {
+                                "textAlign": "center"
+                            }
+                        },
+                        {
+                            "type": "input-text",
+                            "name": "identity",
+                            "label": "Username",
+                            "value": "andre.basse@gmail.com"
+                        },
+                        {
+                            "name": "password",
+                            "type": "input-password",
+                            "label": "Password",
+                            "value": "Hamburg123"
+                        },
+                        {
+                            "type": "container",
+                            "body": [
+                                {
+                                    "type": "submit",
+                                    "level": "primary",
+                                    "label": "Login"
+                                }
+                            ],
+                            "style": {
+                                "display": "flex",
+                                "justifyContent": "flex-end"
+                            }
+                        }
+                    ],
+                    "onEvent": {
+                        "submitSucc": {
+                            "actions": [
+                                {
+                                    "actionType": "custom",
+                                    "script": "localStorage.setItem('pb_auth', JSON.stringify(event.data.result.data)); window.location.href = 'http://127.0.0.1:8090/';"
+                                }
+                            ]
+                        }
+                    }
+                }
+            ]
+        }
+    };
+
+
+
+      (function () {
+        let amis = amisRequire('amis/embed');
+        const match = amisRequire('path-to-regexp').match;
+
+        // If you want to use browserHistory, switch this line of code, nothing else needs to be changed
+        const history = History.createBrowserHistory();
+        //const history = History.createHashHistory();
+
+         let app = schema;
+
+        //check id the user logged in
+        if (window.localStorage.getItem('pb_auth')) {
+          // If the user is logged in, redirect to the dashboard
+          const authData = JSON.parse(window.localStorage.getItem('pb_auth'));
+          if (!authData || !authData.token) {
+            console.log('User not logged in, redirecting to login page');
+            app = loginschema;
+          }
+        } else {
+          // If the user is not logged in, redirect to the login page
+          console.log('User not logged in, redirecting to login page');
+          app = loginschema
+        }
+
+        
+
+        function normalizeLink(to, location = history.location) {
+          to = to || '';
+
+          if (to && to[0] === '#') {
+            to = location.pathname + location.search + to;
+          } else if (to && to[0] === '?') {
+            to = location.pathname + to;
+          }
+
+          const idx = to.indexOf('?');
+          const idx2 = to.indexOf('#');
+          let pathname = ~idx
+            ? to.substring(0, idx)
+            : ~idx2
+            ? to.substring(0, idx2)
+            : to;
+          let search = ~idx ? to.substring(idx, ~idx2 ? idx2 : undefined) : '';
+          let hash = ~idx2 ? to.substring(idx2) : location.hash;
+
+          if (!pathname) {
+            pathname = location.pathname;
+          } else if (pathname[0] != '/' && !/^https?\:\/\//.test(pathname)) {
+            let relativeBase = location.pathname;
+            const paths = relativeBase.split('/');
+            paths.pop();
+            let m;
+            while ((m = /^\.\.?\//.exec(pathname))) {
+              if (m[0] === '../') {
+                paths.pop();
+              }
+              pathname = pathname.substring(m[0].length);
+            }
+            pathname = paths.concat(pathname).join('/');
+          }
+
+          return pathname + search + hash;
+        }
+
+        function isCurrentUrl(to, ctx) {
+          if (!to) {
+            return false;
+          }
+          const pathname = history.location.pathname;
+          const link = normalizeLink(to, {
+            ...location,
+            pathname,
+            hash: ''
+          });
+
+          if (!~link.indexOf('http') && ~link.indexOf(':')) {
+            let strict = ctx && ctx.strict;
+            return match(link, {
+              decode: decodeURIComponent,
+              strict: typeof strict !== 'undefined' ? strict : true
+            })(pathname);
+          }
+
+          return decodeURI(pathname) === link;
+        }
+
+        let amisInstance = amis.embed(
+          '#root',
+          app,
+          {
+            locale: 'de-DE',
+            location: history.location,
+            data: {
+              // Global data, this is controlled data
+            },
+            context: {
+                // Global context data, uncontrolled data that can be accessed at any level, including after custom data mapping in popups.
+                // Can be used to store global configurations, such as API_HOST, so that it can be accessed in page configurations via ${API_HOST}.
+              API_HOST: 'https://3xsw4ap8wah59.cfc-execute.bj.baidubce.com'
+            }
+          },
+          {
+            // watchRouteChange: fn => {
+            //   return history.listen(fn);
+            // },
+            updateLocation: (location, replace) => {
+              location = normalizeLink(location);
+              if (location === 'goBack') {
+                return history.goBack();
+              } else if (
+                (!/^https?\:\/\//.test(location) &&
+                  location ===
+                    history.location.pathname + history.location.search) ||
+                location === history.location.href
+              ) {
+                // If the target address is the same as the current address, do nothing to avoid repeated refresh
+                return;
+              } else if (/^https?\:\/\//.test(location) || !history) {
+                return (window.location.href = location);
+              }
+
+              history[replace ? 'replace' : 'push'](location);
+            },
+            jumpTo: (to, action) => {
+              if (to === 'goBack') {
+                return history.goBack();
+              }
+
+              to = normalizeLink(to);
+
+              if (isCurrentUrl(to)) {
+                return;
+              }
+
+              if (action && action.actionType === 'url') {
+                action.blank === false
+                  ? (window.location.href = to)
+                  : window.open(to, '_blank');
+                return;
+              } else if (action && action.blank) {
+                window.open(to, '_blank');
+                return;
+              }
+
+              if (/^https?:\/\//.test(to)) {
+                window.location.href = to;
+              } else if (
+                (!/^https?\:\/\//.test(to) &&
+                  to === history.pathname + history.location.search) ||
+                to === history.location.href
+              ) {
+                // do nothing
+              } else {
+                history.push(to);
+              }
+            },
+            isCurrentUrl: isCurrentUrl,
+            theme: 'cxd'
+          }
+        );
+
+        history.listen(state => {
+          amisInstance.updateProps({
+            location: state.location || state
+          });
+        });
+      })();
+
+       //overwrite styling
+       let root = document.documentElement;
+        //change some css vars for the toolbar  
+        // root.style.setProperty('--Tabs--sidebar-color', '#000');
+        // root.style.setProperty('--Tabs--sidebar-sideWidth', '3rem');
+        // root.style.setProperty('--Tabs--sidebar-iconSize', '1.2rem');
+
+        //change some base styling 
+        root.style.setProperty('--Layout-aside-bg', '#fff');
+        root.style.setProperty('--Layout-brand-bg', '#fff'); //f7f8fa
+        root.style.setProperty('--Layout-asideLink-color', '#000');
+        root.style.setProperty('--Layout-aside-onAcitve-bg', '#fff');
+        root.style.setProperty('--Layout-aside-onHover-bg', '#fff');
+        root.style.setProperty('--Layout-aside-subList-bg', '#fff'); 
+        root.style.setProperty('--Layout-asideLink-color', '#000');
+        root.style.setProperty('--Layout-brand-color', '#000');
+
+        //Change headerbar color
+        root.style.setProperty('--Layout-header-bg', '#fff');
+
+        //turn of animation duration
+        //root.style.setProperty('--animation-duration', '0');
+        // set --Spinner-bg to nothing
+        root.style.setProperty('--Spinner-bg', 'none');
+
+
+    </script>
+  </body>
+</html>

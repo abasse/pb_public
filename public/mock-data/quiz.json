@@ -1,0 +1,17 @@
+{
+    "status": 0,
+    "msg": "ok",
+    "data": {
+        "count": 2,
+        "rows": [
+            {
+                "title": "Sinnlose Quiz-Fragen zum Testen",
+                "id": "ffe6004a-4dad-44ab-8596-dcccc9619f00"
+            },
+            {
+                "title": "Das fast gleiche sinnlose Quiz",
+                "id": "a32d3c32-d07a-4392-ac7b-df52ff083bba"
+            }
+        ]
+    }
+}
