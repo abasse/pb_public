@@ -2,19 +2,19 @@
 <html lang="de-DE">
   <head>
     <meta charset="UTF-8" />
-    <title>Pocketbase</title>
+    <title>PocketBase CMS</title>
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1"/>
     <meta http-equiv="X-UA-Compatible" content="IE=Edge" />
-    <link rel="stylesheet" title="default" href="http://127.0.0.1:8090/dependencies/amis/sdk.css" />
-    <link rel="stylesheet" href="http://127.0.0.1:8090/dependencies/amis/helper.css" />
-    <link rel="stylesheet" href="http://127.0.0.1:8090/dependencies/amis/iconfont.css" />
-    <script src="http://127.0.0.1:8090//dependencies/amis/sdk.js"></script>
-    <script src="http://127.0.0.1:8090/dependencies/amis/locale/de-DE.js" type="modul"></script>
-    <script src="https://unpkg.com/history@4.10.1/umd/history.js"></script>
+    <link rel="stylesheet" title="default" href="dependencies/amis/sdk.css" />
+    <link rel="stylesheet" href="dependencies/amis/helper.css" />
+    <link rel="stylesheet" href="dependencies/amis/iconfont.css" />
+    <script src="dependencies/amis/sdk.js"></script>
+    <script src="dependencies/amis/locale/de-DE.js" type="modul"></script>
+    <script src="dependencies/history.js"></script>
     <!-- Include Babel Standalone for JSX support in components-->
-    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
-    <script type="text/babel" src="http://127.0.0.1:8090/components/KanbanBoard.js"></script>
+    <script src="dependencies/babel.min.js"></script>
+    <script type="text/babel" src="components/KanbanBoard.js"></script>
 
 
     <style>
@@ -30,13 +30,13 @@
 
       .cxd-Layout-asideWrap {
             border-right: 1px solid #e8e9eb !important;
-}
+      }
 
-        .cxd-Layout-brand{
+      .cxd-Layout-brand{
                border-right: 1px solid #e8e9eb !important; 
         }
 
-     .cxd-Layout-header{
+      .cxd-Layout-header{
            border-bottom: 1px solid #e8e9eb !important; 
         }
     </style>
@@ -47,8 +47,8 @@
 
         const schema = {
             type: "app",
-            brandName: "App",
-            logo: "/public/logo.png",
+            brandName: "PocketBase CMS",
+            logo: "/public/pbcmslogo.svg",
             api: '/pages/site.json',
             header: {
                 "type": "flex",
@@ -74,7 +74,7 @@
                                     "type": "divider"
                                 },
                                 {
-                                    "label": "Logout",
+                                    "label": "Abmelden",
                                     "type": "button",
                                     "onClick": "localStorage.removeItem('pb_auth'); window.location.href = 'http://127.0.0.1:8090/';"
                                 }
@@ -89,7 +89,7 @@
       const loginschema = {
         "type": "page",
         "style": {
-            "backgroundColor": "#f5f5f5",
+            "backgroundColor": "#fff",
             "padding": "0 20px"
         },
         "body": {
@@ -123,23 +123,24 @@
                         "right": 9
                     },
                     "body": [
-                        {
+                       {
                             "type":"html",
-                            "html": "<h3 class='mb-16 font-bold text-2xl'>amis Login</h3>",
+                            "html": "<img src='/public/pbcms.png' alt='PocketBase CMS Logo' style='width: 320px; height: auto;'/ >",
                             "style": {
                                 "textAlign": "center"
                             }
                         },
                         {
                             "type": "input-text",
+                            "className": "mt-8",
                             "name": "identity",
-                            "label": "Username",
+                            "label": "E-Mail",
                             "value": "andre.basse@gmail.com"
                         },
                         {
                             "name": "password",
                             "type": "input-password",
-                            "label": "Password",
+                            "label": "Passwort",
                             "value": "Hamburg123"
                         },
                         {
@@ -148,7 +149,7 @@
                                 {
                                     "type": "submit",
                                     "level": "primary",
-                                    "label": "Login"
+                                    "label": "Anmelden",
                                 }
                             ],
                             "style": {
@@ -195,7 +196,7 @@
         } else {
           // If the user is not logged in, redirect to the login page
           console.log('User not logged in, redirecting to login page');
-          app = loginschema
+          app = loginschema;
         }
 
         

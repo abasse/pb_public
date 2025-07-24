@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="1080" height="1080" viewBox="0 0 1080 1080" xml:space="preserve">
+<desc>Created with Fabric.js 5.2.4</desc>
+<defs>
+</defs>
+<g transform="matrix(1 0 0 1 540 540)" id="01e8c366-4ae5-4a95-882d-103164fa620c"  >
+</g>
+<g transform="matrix(1 0 0 1 540 540)" id="f827c207-2418-487d-bc21-d1a209ab2e32"  >
+<rect style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(255,255,255); fill-rule: nonzero; opacity: 1; visibility: hidden;" vector-effect="non-scaling-stroke"  x="-540" y="-540" rx="0" ry="0" width="1080" height="1080" />
+</g>
+<g transform="matrix(0.13 0 0 -0.13 540 540)"  >
+<path style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1;" vector-effect="non-scaling-stroke"  transform=" translate(-5118.71, -6293.5)" d="M 3665 8756 C 3626 8738 3585 8695 3563 8645 C 3546 8608 3545 8555 3542 7923 L 3539 7240 L 3407 7240 C 3290 7240 3269 7237 3225 7216 C 3160 7186 3094 7112 3075 7047 C 3052 6970 3053 5331 3076 5210 C 3131 4916 3307 4646 3540 4495 C 3651 4423 4621 3930 4745 3882 C 4873 3833 4967 3817 5125 3817 C 5374 3818 5380 3820 6226 4251 C 6491 4385 6684 4491 6726 4522 C 6925 4671 7081 4904 7152 5157 C 7174 5234 7175 5243 7178 6114 C 7181 6916 7179 6998 7164 7047 C 7143 7115 7085 7181 7018 7214 C 6970 7238 6956 7240 6833 7240 L 6700 7240 L 6700 7538 C 6700 7883 6700 7881 6604 7969 C 6547 8021 6123 8429 5912 8635 C 5856 8690 5795 8743 5777 8753 C 5747 8769 5678 8770 4720 8770 C 3886 8769 3689 8767 3665 8756 z M 5590 8213 C 5591 7827 5594 7796 5637 7748 C 5647 7736 5675 7718 5700 7706 C 5743 7686 5763 7685 6128 7682 L 6510 7679 L 6508 7462 L 6505 7245 L 5123 7242 L 3740 7240 L 3740 7899 C 3740 8517 3741 8560 3758 8569 C 3769 8576 4085 8579 4683 8580 L 5590 8580 L 5590 8213 z M 6344 7948 L 6415 7881 L 6103 7880 L 5790 7880 L 5790 8181 L 5790 8482 L 6031 8249 C 6164 8120 6304 7985 6344 7948 z M 6955 7015 L 6980 6991 L 6980 6147 L 6980 5302 L 6955 5204 C 6896 4976 6770 4790 6595 4672 C 6509 4614 6310 4510 5808 4260 C 5319 4016 5292 4005 5110 4005 C 4922 4005 4865 4027 4350 4290 C 3628 4660 3607 4672 3500 4786 C 3390 4903 3324 5033 3281 5213 C 3263 5290 3262 5346 3259 6130 C 3257 6589 3259 6975 3264 6988 C 3282 7042 3177 7039 5128 7040 L 6931 7040 L 6955 7015 z" stroke-linecap="round" />
+</g>
+<g transform="matrix(0.13 0 0 -0.13 485 309.73)"  >
+<path style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1;" vector-effect="non-scaling-stroke"  transform=" translate(-4669.95, -8079.99)" d="M 4089 8151 C 4038 8100 4056 8014 4122 7991 C 4161 7977 5137 7976 5195 7990 C 5278 8009 5308 8094 5251 8151 L 5222 8180 L 4670 8180 L 4118 8180 L 4089 8151 z" stroke-linecap="round" />
+</g>
+<g transform="matrix(0.13 0 0 -0.13 473.04 375.1)"  >
+<path style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1;" vector-effect="non-scaling-stroke"  transform=" translate(-4577.79, -7589.61)" d="M 4120 7672 C 4053 7639 4044 7564 4102 7515 L 4132 7490 L 4585 7490 L 5039 7490 L 5065 7513 C 5087 7531 5092 7544 5092 7584 C 5092 7647 5069 7671 4998 7681 C 4969 7685 4767 7689 4550 7689 C 4193 7690 4152 7688 4120 7672 z" stroke-linecap="round" />
+</g>
+<g transform="matrix(0.13 0 0 -0.13 353.46 521.57)"  >
+<path style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1;" vector-effect="non-scaling-stroke"  transform=" translate(-3672.46, -6490.68)" d="M 3525 6584 C 3494 6551 3492 6502 3520 6467 C 3544 6437 3679 6381 3749 6373 C 3789 6369 3798 6371 3820 6394 C 3853 6430 3853 6482 3819 6515 C 3793 6542 3616 6610 3574 6610 C 3560 6610 3538 6599 3525 6584 z" stroke-linecap="round" />
+</g>
+<g transform="matrix(0.13 0 0 -0.13 739.75 521.73)"  >
+<path style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1;" vector-effect="non-scaling-stroke"  transform=" translate(-6569.56, -6489.45)" d="M 6535 6575 C 6434 6537 6400 6507 6400 6456 C 6400 6415 6441 6370 6479 6370 C 6522 6370 6671 6433 6707 6466 C 6747 6504 6750 6537 6714 6579 C 6680 6620 6650 6619 6535 6575 z" stroke-linecap="round" />
+</g>
+<g transform="matrix(0.13 0 0 -0.13 663.58 547.39)"  >
+<path style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1;" vector-effect="non-scaling-stroke"  transform=" translate(-5998.44, -6297.16)" d="M 5955 6380 C 5856 6348 5820 6319 5820 6271 C 5820 6234 5853 6193 5888 6186 C 5923 6178 6130 6242 6153 6268 C 6184 6302 6185 6343 6155 6378 C 6121 6419 6079 6419 5955 6380 z" stroke-linecap="round" />
+</g>
+<g transform="matrix(0.13 0 0 -0.13 428.53 549.11)"  >
+<path style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1;" vector-effect="non-scaling-stroke"  transform=" translate(-4235.71, -6284.19)" d="M 4079 6371 C 4036 6327 4044 6269 4098 6238 C 4130 6219 4304 6170 4338 6170 C 4375 6170 4420 6222 4420 6263 C 4420 6316 4382 6342 4256 6374 C 4124 6407 4115 6407 4079 6371 z" stroke-linecap="round" />
+</g>
+<g transform="matrix(0.13 0 0 -0.13 507.76 566.29)"  >
+<path style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1;" vector-effect="non-scaling-stroke"  transform=" translate(-4829.87, -6155.73)" d="M 4710 6253 C 4647 6229 4630 6158 4678 6111 C 4700 6088 4721 6081 4790 6070 C 4928 6048 4958 6050 4986 6083 C 5017 6119 5017 6164 4987 6193 C 4958 6223 4749 6268 4710 6253 z" stroke-linecap="round" />
+</g>
+<g transform="matrix(0.13 0 0 -0.13 585.35 567.01)"  >
+<path style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1;" vector-effect="non-scaling-stroke"  transform=" translate(-5411.88, -6150.36)" d="M 5435 6245 C 5430 6244 5392 6237 5351 6230 C 5298 6221 5270 6211 5253 6194 C 5220 6161 5222 6116 5260 6078 C 5294 6044 5292 6044 5469 6072 C 5560 6086 5594 6111 5594 6163 C 5594 6220 5559 6250 5496 6249 C 5468 6249 5441 6247 5435 6245 z" stroke-linecap="round" />
+</g>
+</svg>

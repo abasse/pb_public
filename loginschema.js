@@ -1,7 +1,7 @@
 const loginschema = {
     "type": "page",
     "style": {
-        "backgroundColor": "#f5f5f5",
+        "backgroundColor": "#fff",
         "padding": "0 20px"
     },
     "body": {
