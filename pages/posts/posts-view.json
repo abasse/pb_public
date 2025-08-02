@@ -17,7 +17,9 @@
       "initApi": {
                 "url": "/api/collections/posts/records/${params.id}",
                 "headers": {
-                    "Authorization": "${ls:auth.token}"}},
+                    "Authorization": "${ls:pb_auth.token}"
+                 }
+                 },
       "controls": [
         {
           "type": "static",

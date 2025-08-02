@@ -1,6 +1,6 @@
 {
     "type": "page",
-    "title": "New Post",
+    "title": "Neuer Post",
     "remark": null,
     "toolbar": [
       {
@@ -13,17 +13,18 @@
     "body": [
         {
             "type": "form",
-            "title": "New",
+            "title": "Neuer Post",
             "debug": false,
+            "redirect": "/posts/list",
             "api": {
                 "method": "post",
                 "url": "/api/collections/posts/records",
                 "headers": {
-                    "Authorization": "${ls:auth.token}"
+                     "Authorization": "${ls:pb_auth.token}"
                 },
                 "messages": {
-                    "success": "Saved",
-                    "failed": "Failed!"
+                    "success": "Gespeichert",
+                    "failed": "Fehlgeschlagen!"
                 }
             },
             "mode": "horizontal",
@@ -53,7 +54,7 @@
             "actions": [
                 {
                     "type": "submit",
-                    "label": "Save",
+                    "label": "Speichern",
                     "level": "primary"
                 }
             ]

@@ -2,7 +2,6 @@
   "status": 0,
   "msg": "",
   "data": {
-    "totalposts": 1111,
     "pages": [
       {
         "label": "Home",
@@ -52,7 +51,6 @@
           },
           {
             "label": "Page B",
-            "badge": 3,
             "badgeClassName": "bg-info",
             "schema": {
               "type": "page",
@@ -70,7 +68,7 @@
           },
           {
             "label": "Posts",
-            "badge": "${totalposts}",
+            "badge": "${postcount}",
             "url": "/posts",
             "rewrite": "/posts/list",
             "icon": "fa fa-file-text",
@@ -101,7 +99,6 @@
           },
            {
             "label": "Tasks",
-            "badge": "",
             "url": "/tasks",
             "rewrite": "/tasks/list",
             "icon": "fa fa-cube",

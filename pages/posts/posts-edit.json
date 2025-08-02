@@ -13,23 +13,23 @@
     "body": [
         {
             "type": "form",
-            "title": "Edit - ${params.id}",
+            "title": "Bearbeiten - ${params.id}",
             "debug": false,
             "initApi": {
                 "url": "/api/collections/posts/records/${params.id}",
                 "headers": {
-                    "Authorization": "${ls:auth.token}"
+                  "Authorization": "${ls:pb_auth.token}"
                 }
             },
             "api": {
                 "method": "patch",
                 "url": "/api/collections/posts/records/${params.id}",
                 "headers": {
-                    "Authorization": "${ls:auth.token}"
+                     "Authorization": "${ls:pb_auth.token}"
                 },
                 "messages": {
-                    "success": "Saved",
-                    "failed": "Failed!"
+                    "success": "Gespeichert",
+                    "failed": "Fehlgeschlagen!"
                 }
             },
             "mode": "horizontal",
@@ -76,7 +76,7 @@
             "actions": [
                 {
                     "type": "submit",
-                    "label": "Save",
+                    "label": "Spiechern",
                     "level": "primary"
                 }
             ]

@@ -23,6 +23,20 @@
           "Authorization": "${ls:pb_auth.token}"
         }
       },
+        "onEvent": {
+          "fetchInited": { 
+            "actions": [ 
+              {
+              "actionType": "setValue",
+              "componentId": "app",
+              "args": {
+                "value": {"postcount": "${event.data.responseData.totalItems}"}
+              }
+            }
+
+            ]
+          }
+      },
       "syncLocation": false,
       "filter": {
         "title": "",
