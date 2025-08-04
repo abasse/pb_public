@@ -16,7 +16,14 @@
     <script src="http://127.0.0.1:8090/dependencies/babel.min.js"></script>
     <script type="text/babel" src="http://127.0.0.1:8090/components/KanbanBoard.js"></script>
 
+  <script src="https://cdn.jsdelivr.net/npm/@editorjs/list@latest"></script><!-- List -->
+  <script src="https://cdn.jsdelivr.net/npm/@editorjs/header@latest"></script><!-- Header -->
+  <script src="https://cdn.jsdelivr.net/npm/@editorjs/paragraph@latest"></script><!-- Paragraph -->
 
+  <script src="https://cdn.jsdelivr.net/npm/@editorjs/quote@latest"></script><!-- Quote -->
+  <script src="https://cdn.jsdelivr.net/npm/@editorjs/editorjs@latest"></script>
+
+    <script type="text/babel" src="http://127.0.0.1:8090/components/TextEditorjs.js"></script>
     <style>
       html,
       body,
@@ -45,6 +52,9 @@
     <div id="root" class="app-wrapper"></div>
     <script type="module">
 
+   
+
+
         const schema = {
             type: "app",
             brandName: "PocketBase CMS",
@@ -53,14 +63,13 @@
             name:'app',
             id:'app',
             data:{
-                postcount: '',
+                postcount: 0,
             },
             header: {
                 "type": "flex",
                 "justify": "flex-end",
                 "className": "w-full",
                 "items": [
-                  { type:'tpl', tpl: '${postcount}' },
                     {
                         "type": "action",
                         "body": {
@@ -183,6 +192,11 @@
 
       (function () {
         let amis = amisRequire('amis/embed');
+        let amisLib = amisRequire('amis');
+        let React = amisRequire('react');
+
+       
+
         const match = amisRequire('path-to-regexp').match;
 
         // If you want to use browserHistory, switch this line of code, nothing else needs to be changed
@@ -267,7 +281,7 @@
           return decodeURI(pathname) === link;
         }
 
-        let amisInstance = amis.embed(
+        let amisScoped  = amis.embed(
           '#root',
           app,
           {

@@ -14,7 +14,7 @@
         {
             "type": "form",
             "title": "Bearbeiten - ${params.id}",
-            "debug": false,
+            "debug": true,
             "initApi": {
                 "url": "/api/collections/posts/records/${params.id}",
                 "headers": {
@@ -61,6 +61,11 @@
                     "type": "textarea",
                     "label": "Text"
                 },
+                 {
+                    "label": "Body",
+                    "type": "text-editorjs", 
+                    "name": "body"
+                 },
                 {
                     "name": "published",
                     "type": "switch",

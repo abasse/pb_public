@@ -9,63 +9,8 @@
         "redirect": "/index/1"
       },
       {
-        "label": "Examples",
+        "label": "Sammlungen",
         "children": [
-          {
-            "label": "Page A",
-            "url": "index",
-            "schema": {
-              "type": "page",
-              "title": "Page A",
-              "body": "Page A"
-            },
-            "children": [
-              {
-                "label": "Page A-1",
-                "url": "1",
-                "schema": {
-                  "type": "page",
-                  "title": "Page A-1",
-                  "body": "Page A-1"
-                }
-              },
-              {
-                "label": "Page A-2",
-                "url": "2",
-                "schema": {
-                  "type": "page",
-                  "title": "Page A-2",
-                  "body": "Page A-2"
-                }
-              },
-              {
-                "label": "Page A-3",
-                "url": "3",
-                "schema": {
-                  "type": "page",
-                  "title": "Page A-3",
-                  "body": "Page A-3"
-                }
-              }
-            ]
-          },
-          {
-            "label": "Page B",
-            "badgeClassName": "bg-info",
-            "schema": {
-              "type": "page",
-              "title": "Page B",
-              "body": "Page B"
-            }
-          },
-          {
-            "label": "Page C",
-            "schema": {
-              "type": "page",
-              "title": "Page C",
-              "body": "Page C"
-            }
-          },
           {
             "label": "Posts",
             "badge": "${postcount}",
