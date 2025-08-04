@@ -47,8 +47,14 @@ class EditorJSRenderer extends React.Component {
             data: {},
             tools: {
                 header: Header,
-                paragraph: Paragraph,
-                quote: Quote,
+                paragraph: {
+                class: Paragraph,
+                inlineToolbar: true
+                },
+                quote: {
+                    class: Quote,
+                    inlineToolbar: true
+                },
                 list: {
                     class: List,
                     inlineToolbar: true,
