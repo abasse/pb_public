@@ -1,6 +1,8 @@
 
 const React = window.amisRequire("react");
 
+
+
 class EditorJSRenderer extends React.Component {
     constructor(props) {
         super(props);
@@ -9,7 +11,58 @@ class EditorJSRenderer extends React.Component {
         this.state = {
             value: props.value || props.data?.[props.name] || null
         };
+
     }
+
+        async openDrawer(formschema, data) {
+
+         const drawerParentId = 'app';
+        if (!drawerParentId) {
+            console.warn("Component – cannot open drawer, please configure `drawerParentId`");
+            return;
+        }
+        const drawerParent = window.amisInstance.getComponentById(drawerParentId);
+
+
+       // const schemaResponse = await fetch(`/schema.json`);
+       //  const body = await schemaResponse.json();
+        const drawerAction = {
+            actionType: "drawer",
+            drawer: {
+                title: "Detailansicht",
+                body: formschema,
+                onEvent: {
+                    confirm: {
+                        actions: [
+                            {
+                                actionType: "custom",
+                                script: (...args) => this.onDrawerConfirm(...args),
+                            },
+                        ],
+                    },
+                },
+            },
+        };
+        drawerParent.props.onAction(null, drawerAction, data);
+    }
+
+    async onDrawerConfirm(drawer, doAction, event, action) {
+        const newData = event.data;
+
+        this.setBlockDataById( newData.id, newData);
+    }
+
+
+     setBlockDataById( blockId, newData) {
+        const targetBlock =  this.editor.blocks.getById(blockId);
+
+        if (targetBlock === null) {
+            console.warn(`Kein Block mit ID ${blockId} gefunden.`);
+            return;
+        }
+        this.editor.blocks.update(blockId, newData);
+    }
+
 
     componentDidMount() {
         this.initEditor();
@@ -42,6 +95,7 @@ class EditorJSRenderer extends React.Component {
         const List = window.EditorjsList;
         const Quote = window.Quote;
 
+
         this.editor = new EditorJS({
             holder: this.holder.current,
             data: {},
@@ -60,6 +114,12 @@ class EditorJSRenderer extends React.Component {
                     inlineToolbar: true,
                     config: {
                         defaultStyle: 'unordered'
+                    }
+                },
+               twoInputs: {
+                    class: TwoInputsTool,
+                    config: {
+                        openDrawer: this.openDrawer.bind(this)
                     }
                 }
             },
@@ -81,6 +141,12 @@ class EditorJSRenderer extends React.Component {
         return (
             <div className="editorjs-wrapper" style={{ border: '1px solid #e8e9eb', borderRadius: 4, padding: 8, background: '#fff' }}>
                 <div ref={this.holder} id="editorjs" />
+                <div
+                    className="btn btn-primary mt-2"
+                    onClick={() => this.openDrawer(this.state.value)}
+                >
+                    Open Drawer
+                </div>
             </div>
         );
     }

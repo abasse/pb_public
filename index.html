@@ -19,9 +19,10 @@
   <script src="https://cdn.jsdelivr.net/npm/@editorjs/list@latest"></script><!-- List -->
   <script src="https://cdn.jsdelivr.net/npm/@editorjs/header@latest"></script><!-- Header -->
   <script src="https://cdn.jsdelivr.net/npm/@editorjs/paragraph@latest"></script><!-- Paragraph -->
-
+  <script src="http://127.0.0.1:8090/dependencies/editorjs/two-inputs.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/@editorjs/quote@latest"></script><!-- Quote -->
   <script src="https://cdn.jsdelivr.net/npm/@editorjs/editorjs@latest"></script>
+
 
     <script type="text/babel" src="http://127.0.0.1:8090/components/TextEditorjs.js"></script>
     <style>
@@ -50,9 +51,10 @@
   </head>
   <body>
     <div id="root" class="app-wrapper"></div>
-    <script type="module">
+    <script>
 
-   
+      // Define the schema for the application
+      window.amisInstance = null;
 
 
         const schema = {
@@ -281,7 +283,7 @@
           return decodeURI(pathname) === link;
         }
 
-        let amisScoped  = amis.embed(
+        amisInstance  = amis.embed(
           '#root',
           app,
           {
